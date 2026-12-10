@@ -16,7 +16,7 @@ Open the local address printed by Hugo. Pushes to `main` trigger the GitHub Page
 
 ## Engraved portraits
 
-The original photos live in [assets/media/portraits/](assets/media/portraits/). Treat them as read-only inputs. Write rendered portraits to [assets/generated/portraits/](assets/generated/portraits/), where they can be regenerated. The [line-screen renderer](scripts/line_screen.py) requires Python 3.10 or later, Pillow, and NumPy. Run these commands from this repository's root.
+The original photos and hand-maintained portrait artwork live in [assets/media/portraits/](assets/media/portraits/). Treat them as read-only inputs. Write reproducible renders to [assets/generated/portraits/](assets/generated/portraits/). The [line-screen renderer](scripts/line_screen.py) requires Python 3.10 or later, Pillow, and NumPy. Run these commands from this repository's root.
 
 The longer suit photo can be rendered with diagonal hatching at 60° from horizontal, or 30° from vertical.
 
@@ -40,7 +40,7 @@ python3 scripts/line_screen.py \
 
 Use a smaller `--spacing` at the same output width for finer lines and a smaller `--bend` for less curvature. Increase `--bend-smooth` for broader curves or reduce `--smooth` to retain more detail. Increase `--gamma` to lighten midtones, or use `--tone-range BLACK WHITE` to set the source black and white points between 0 and 255. Run `python3 scripts/line_screen.py --help` for the full options.
 
-The standalone mockup embeds the sideways engraving. Hugo reads the canonical site avatar from `content/authors/admin/avatar.jpg`.
+The homepage uses the animated portrait in the original assets folder and the generated still for reduced motion. The standalone mockup embeds the sideways engraving. Hugo reads the canonical site avatar from `content/authors/admin/avatar.jpg`.
 
 ## Credits
 
