@@ -1,0 +1,135 @@
+{{- $portrait := resources.Get "generated/portraits/avatar-sideways-engraved.png" -}}
+{{- $stylesheet := resources.Get "css/deep-slate.css" | minify | fingerprint -}}
+{{- $icon := resources.Get "media/icon.png" -}}
+{{- $experience := site.GetPage "/experience" -}}
+{{- $profiles := dict -}}
+{{- with site.GetPage "/authors/admin" -}}
+  {{- range .Params.profiles -}}
+    {{- $profiles = merge $profiles (dict (path.Base .icon) .url) -}}
+  {{- end -}}
+{{- end -}}
+{{- $social := slice (dict "label" "GitHub" "url" $profiles.github) (dict "label" "LinkedIn" "url" $profiles.linkedin) (dict "label" "ORCID" "url" $profiles.orcid) -}}
+<!doctype html>
+<html lang="{{ site.LanguageCode | default site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }}</title>
+  <meta name="description" content="{{ .Params.description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ .Params.description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ $portrait.Permalink }}">
+  <meta property="og:image:alt" content="Line-screen engraving of Paolo Bonfini">
+  {{ with $icon }}<link rel="icon" href="{{ .RelPermalink }}">{{ end }}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500..650&amp;family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ $stylesheet.RelPermalink }}" integrity="{{ $stylesheet.Data.Integrity }}">
+</head>
+<body>
+
+<aside class="side" aria-label="About and navigation">
+  <h1>{{ .Title }}</h1>
+  <div class="role muted">{{ .Params.role }}</div>
+  <p>{{ .Params.description }}</p>
+  <div class="links">
+    {{ partial "deep-slate/profile-links.html" $social }}
+    {{ with $experience }}<a href="{{ .RelPermalink }}">Experience</a>{{ end }}
+  </div>
+  <nav class="jump" aria-label="Work">
+    <a class="i" href="#industry"><b>Industry</b><span>Data science and AI</span></a>
+    <a class="r" href="#research"><b>Research</b><span>Astrophysics and bioinformatics</span></a>
+    <a class="academy-link" href="#astrostat"><b>AstroStat Academy</b><span>Teaching and events</span></a>
+  </nav>
+  <ul class="muted">
+    <li><a href="#industry">Industry</a></li>
+    <li><a href="#research">Research</a></li>
+    {{ with $profiles.orcid }}<li><a href="{{ . }}">Publications</a></li>{{ end }}
+  </ul>
+</aside>
+
+<main>
+  <section class="band me" id="about">
+    <div class="wrap">
+      <div class="intro">
+        <div>
+          <h1>{{ .Title }}</h1>
+          <div class="role muted">{{ .Params.role }}</div>
+          <p class="lead">{{ .Params.description }}</p>
+          <div class="links">
+            {{ partial "deep-slate/profile-links.html" $social }}
+            {{ with $experience }}<a href="{{ .RelPermalink }}">Experience</a>{{ end }}
+          </div>
+        </div>
+        <img class="photo" src="{{ $portrait.RelPermalink }}" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}"
+          alt="Line-screen engraving of Paolo Bonfini looking sideways">
+      </div>
+    </div>
+  </section>
+
+  {{ $bands := slice
+    (dict "id" "industry" "tone" "ind" "content" .Params.industry)
+    (dict "id" "research" "tone" "res" "content" .Params.research)
+    (dict "id" "astrostat" "tone" "academy" "content" .Params.astrostat)
+  }}
+  {{ range $band := $bands }}
+  {{ with $band.content }}
+  <section class="band {{ $band.tone }}" id="{{ $band.id }}">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <h2>{{ .title }}</h2>
+          <div class="years muted">{{ .period }}</div>
+        </div>
+        <p>{{ .summary }}</p>
+      </div>
+      <div class="grid">
+        {{ range .projects }}
+        <article class="card{{ with .metric }} feature{{ end }}">
+          {{ with .where }}<div class="where muted">{{ . }}</div>{{ end }}
+          {{ if .metric }}
+          <div class="num">
+            {{ .metric }}
+            {{ with .metric_label }}<span class="metric-label">{{ . }}</span>{{ end }}
+          </div>
+          {{ end }}
+          <div class="body">
+            <h3>{{ .title }}</h3>
+            <p>{{ .description }}</p>
+            {{ with .stack }}<div class="stack muted">{{ . }}</div>{{ end }}
+            {{ with .profile }}
+              {{ with index $profiles . }}<p><a href="{{ . }}">View publications on ORCID</a></p>{{ end }}
+            {{ end }}
+          </div>
+        </article>
+        {{ end }}
+      </div>
+      {{ with .more }}
+      <div class="links section-links"><a href="{{ .url }}">{{ .label }}</a></div>
+      {{ end }}
+      {{ with .visiting }}
+      <div class="aside">
+        <h4>Visiting positions</h4>
+        <ul>
+          {{ range . }}<li>{{ .position }} <span class="muted">{{ .place }}</span></li>{{ end }}
+        </ul>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+  {{ end }}
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>{{ .Title }}, {{ .Params.location }}</span>
+    <span class="footer-links">{{ partial "deep-slate/profile-links.html" $social }}</span>
+  </div>
+</footer>
+
+</body>
+</html>

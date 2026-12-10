@@ -1,0 +1,5 @@
+{{- range . }}
+  {{- if .url }}
+<a href="{{ .url }}">{{ .label }}</a>
+  {{- end }}
+{{- end }}

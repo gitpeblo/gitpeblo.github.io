@@ -1,125 +1,89 @@
 ---
-# Leave the homepage title empty to use the site title
-title: ""
-date: 2025-06-02
-type: landing
+title: Paolo Bonfini
+date: '2025-06-02'
+role: Senior Data Scientist and Research Engineer, Rome
+description: I build machine-learning systems for industry, with a focus on model selection, optimization
+  and time-series forecasting. My research background spans over ten years in astrophysics, bioinformatics
+  and quantum machine learning.
+location: Rome
+industry:
+  title: Industry
+  period: 2021 to today
+  summary: 'Three companies, one thread: taking statistical and ML methods out of the lab and
+    making them run in production, from infrastructure tuning to AI products and quantum ML.'
+  projects:
+  - where: Carrera / Ballista, 2021–2023
+    title: ML-driven tuning of Kafka infrastructure
+    description: Replaced manual configuration of Kafka clusters with a model that predicts good
+      settings, cutting setup time by three orders of magnitude.
+    metric: 1000×
+  - where: Quantum Innovation, 2023–2025
+    title: Quantum ML for time-series forecasting
+    description: Developed classical and quantum ML forecasting methods and built an interactive
+      learning platform for QML.
+    stack: PennyLane, JAX, PyTorch
+  - where: UniversiData, 2025–today
+    title: AI generator for teaching material
+    description: An LLM pipeline that drafts course content inside a learning management system.
+    stack: GPT API, AI agents, Python
+  - where: UniversiData, 2025–today
+    title: Customer recommendation engine
+    description: Clustering-based system that groups customers and suggests relevant products.
+    stack: scikit-learn, Python
+  - where: Quantum Innovation, 2023–2025
+    title: Technical lead on AI projects
+    description: Supervised teams working on LLMs, computer vision and 3D reconstruction with
+      NeRF.
+    stack: Hugging Face, PyTorch
+research:
+  title: Research
+  period: 2008 to 2021
+  summary: A PhD and seven years of postdocs studying how galaxies form and evolve, followed by
+    a year applying ML to genomics. This is where the statistics and modelling behind my industry
+    work come from.
+  projects:
+  - where: Athens, UNAM Mexico, Swinburne Australia, 2013–2020
+    title: Galaxy morphology and evolution
+    description: Built physical models, numerical simulations and dedicated analysis software
+      for multi-wavelength observations.
+    metric: 25+
+    metric_label: Peer-reviewed papers
+  - where: University of Crete, 2020–2021
+    title: Translating genomic data across species
+    description: Designed an ML method that maps genomic signals between different diseases and
+      organisms.
+    stack: TensorFlow, Python
+  - where: University of Crete, UNAM
+    title: University teaching
+    description: Lecturer in machine learning at the University of Crete (2022–2025) and in astrophysics
+      at UNAM (2017).
+  - where: Research record
+    title: Selected publications
+    description: Publications in astrophysics, bioinformatics and machine learning.
+    profile: orcid
+  visiting:
+  - position: Harvard-Smithsonian Center for Astrophysics
+    place: Cambridge, MA
+  - position: California Institute of Technology
+    place: Pasadena
+  - position: NASA Goddard Space Flight Center
+    place: Maryland
+  - position: PhD in Astrophysics
+    place: University of Crete, 2013
 
-design:
-  # Default section spacing
-  spacing: "6rem"
-
-sections:
-  - block: resume-biography-3
-    content:
-      # Choose a user profile to display (a folder name within `content/authors/`)
-      username: admin
-      text: ""
-      # Show a call-to-action button under your biography? (optional)
-      # button:
-      #   text: Download CV
-      #   url: uploads/resume.pdf
-    design:
-      css_class: dark
-      background:
-        color: black
-        image:
-          # Add your image background to `assets/media/`.
-          filename: stacked-peaks.svg
-          filters:
-            brightness: 1.0
-          size: cover
-          position: center
-          parallax: false
-  # - block: markdown
-  #   content:
-  #     title: '📚 My Research'
-  #     subtitle: ''
-  #     text: |-
-  #       Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
-
-  #       I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
-        
-  #       Please reach out to collaborate 😃
-  #   design:
-  #     columns: '1'
-  # - block: collection
-  #   id: papers
-  #   content:
-  #     title: Featured Publications
-  #     filters:
-  #       folders:
-  #         - publication
-  #       featured_only: true
-  #   design:
-  #     view: article-grid
-  #     columns: 2
-  # - block: collection
-  #   content:
-  #     title: Recent Publications
-  #     text: ""
-  #     filters:
-  #       folders:
-  #         - publication
-  #       exclude_featured: false
-  #   design:
-  #     view: citation
-  # - block: collection
-  #   id: talks
-  #   content:
-  #     title: Recent & Upcoming Talks
-  #     filters:
-  #       folders:
-  #         - event
-  #   design:
-  #     view: article-grid
-  #     columns: 1
-  # - block: collection
-  #   id: news
-  #   content:
-  #     title: Recent News
-  #     subtitle: ''
-  #     text: ''
-  #     # Page type to display. E.g. post, talk, publication...
-  #     page_type: post
-  #     # Choose how many pages you would like to display (0 = all pages)
-  #     count: 5
-  #     # Filter on criteria
-  #     filters:
-  #       author: ""
-  #       category: ""
-  #       tag: ""
-  #       exclude_featured: false
-  #       exclude_future: false
-  #       exclude_past: false
-  #       publication_type: ""
-  #     # Choose how many pages you would like to offset by
-  #     offset: 0
-  #     # Page order: descending (desc) or ascending (asc) date.
-  #     order: desc
-  #   design:
-  #     # Choose a layout view
-  #     view: date-title-summary
-  #     # Reduce spacing
-  #     spacing:
-  #       padding: [0, 0, 0, 0]
-  # - block: cta-card
-  #   demo: true # Only display this section in the Hugo Blox Builder demo site
-  #   content:
-  #     title: 👉 Build your own academic website like this
-  #     text: |-
-  #       This site is generated by Hugo Blox Builder - the FREE, Hugo-based open source website builder trusted by 250,000+ academics like you.
-
-  #       <a class="github-button" href="https://github.com/HugoBlox/hugo-blox-builder" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star HugoBlox/hugo-blox-builder on GitHub">Star</a>
-
-  #       Easily build anything with blocks - no-code required!
-        
-  #       From landing pages, second brains, and courses to academic resumés, conferences, and tech blogs.
-  #     button:
-  #       text: Get Started
-  #       url: https://hugoblox.com/templates/
-  #   design:
-  #     card:
-  #       # Card background color (CSS class)
-  #       css_class: "bg-primary-700"
-  #       css_style: ""
+astrostat:
+  title: AstroStat Academy
+  period: Co-founder
+  summary: AstroStat Academy is an educational initiative for researchers and teams working
+    with statistics, machine learning, and AI.
+  projects:
+  - title: Training and applied work
+    description: Hands-on schools are a core part of what we do. We also run hackathons
+      and work with research and industry teams on applied statistical problems.
+  - title: My role
+    description: I teach topics such as hypothesis testing and Gaussian processes, help
+      shape our training programs, and organize events with the Academy team.
+  more:
+    label: Visit AstroStat Academy
+    url: https://www.astrostat.academy/
 ---
