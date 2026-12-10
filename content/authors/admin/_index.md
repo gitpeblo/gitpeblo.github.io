@@ -83,63 +83,79 @@ education:
   #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
   #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
   #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
-work:
-  # - position: Director of Cloud Infrastructure
-  #   company_name: GenCoin
-  #   company_url: ''
-  #   company_logo: ''
-  #   date_start: 2021-01-01
-  #   date_end: ''
-  #   summary: |2-
-  #     Responsibilities include:
-  #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  # - position: Backend Software Engineer
-  #   company_name: X
-  #   company_url: ''
-  #   company_logo: ''
-  #   date_start: 2016-01-01
-  #   date_end: 2020-12-31
-  #   summary: |
-  #     Responsibilities include:
-  #     - Migrated infrastructure to a new data center
-  #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  #     - lorem ipsum dolor sit amet, consectetur adipiscing elit
 
-# Skills
-# Add your own SVG icons to `assets/media/icons/`
+# The CV lists these roles by year. The Experience page displays years only.
+work:
+  - position: Senior Data Scientist
+    company_name: UniversiData (Italy)
+    date_start: '2025-01-01'
+    summary: |
+      - Teach machine learning, AI agents, and time-series analysis to business teams.
+      - Developed an AI generator for teaching materials within a learning management system.
+      - Developed a clustering-based customer recommendation system.
+  - position: Leading Research Engineer
+    company_name: Quantum Innovation (Greece)
+    date_start: '2023-01-01'
+    date_end: '2025-01-01'
+    summary: |
+      - Developed classical and quantum machine-learning methods for time-series forecasting.
+      - Created an interactive learning platform for quantum machine learning.
+      - Supervised projects on language models, computer vision, and 3D reconstruction with NeRF.
+  - position: Lecturer in Machine Learning
+    company_name: University of Crete (Greece)
+    date_start: '2022-01-01'
+    date_end: '2025-01-01'
+    summary: Taught university-level machine learning courses.
+  - position: Senior Data Scientist
+    company_name: Carrera / Ballista (USA)
+    date_start: '2021-01-01'
+    date_end: '2023-01-01'
+    summary: |
+      - Applied machine learning to DevOps and reduced Kafka cluster setup time by a factor of 1000.
+      - Led teams working on data analysis and machine-learning projects.
+  - position: Postdoctoral Researcher in Bioinformatics
+    company_name: University of Crete (Greece)
+    date_start: '2020-01-01'
+    date_end: '2021-01-01'
+    summary: Designed a machine-learning algorithm to translate genomic data across different diseases and species.
+  - position: Teaching Assistant in Machine Learning
+    company_name: University of Crete (Greece)
+    date_end: '2020-01-01'
+    summary: Assisted in teaching university-level machine learning.
+  - position: Co-founder and Instructor
+    company_name: AstroStat Academy
+    date_start: '2019-01-01'
+    summary: Co-founded the AstroStat School in Crete and help teach and organize the Academy’s statistics and machine-learning schools.
+  - position: Lecturer in Astrophysics
+    company_name: National Autonomous University of Mexico (UNAM)
+    date_end: '2017-01-01'
+    summary: Taught astrophysics at UNAM in Mexico.
+  - position: Postdoctoral Researcher in Astrophysics
+    company_name: National Observatory of Athens, UNAM, and Swinburne University
+    date_start: '2013-01-01'
+    date_end: '2020-01-01'
+    summary: Studied galaxy morphology and evolution using astronomical observations, physical models, numerical simulations, and dedicated research software.
+  - position: Visiting Researcher
+    company_name: Caltech, NASA Goddard Space Flight Center, and Harvard-Smithsonian Center for Astrophysics
+    date_start: '2008-01-01'
+    date_end: '2019-01-01'
+    summary: Held visiting research positions in Pasadena, the Washington, D.C. area, and Cambridge, Massachusetts.
+
 skills:
-  # - name: Technical Skills
-  #   items:
-  #     - name: Python
-  #       description: ''
-  #       percent: 80
-  #       icon: code-bracket
-  #     - name: Data Science
-  #       description: ''
-  #       percent: 100
-  #       icon: chart-bar
-  #     - name: SQL
-  #       description: ''
-  #       percent: 40
-  #       icon: circle-stack
-  # - name: Hobbies
-  #   color: '#eeac02'
-  #   color_border: '#f0bf23'
-  #   items:
-  #     - name: Hiking
-  #       description: ''
-  #       percent: 60
-  #       icon: person-simple-walk
-  #     - name: Cats
-  #       description: ''
-  #       percent: 100
-  #       icon: cat
-  #     - name: Photography
-  #       description: ''
-  #       percent: 80
-  #       icon: camera
+  - name: Technical
+    items:
+      - name: Data analysis
+        description: Exploratory data analysis and classical and Bayesian inference.
+      - name: Machine learning and forecasting
+        description: Model selection, time-series forecasting, and optimization.
+      - name: Applied AI and ML engineering
+        description: LLM applications, AI agents, and streaming ML systems.
+  - name: Teaching and leadership
+    items:
+      - name: Teaching and curriculum design
+        description: Statistics, machine learning, and AI for university and industry audiences.
+      - name: Program and team leadership
+        description: Leading technical teams and organizing training programs as a co-founder of AstroStat Academy.
 
 languages:
   - name: Italian
@@ -151,36 +167,6 @@ languages:
   - name: Spanish
     percent: 50
 
-# Awards.
-#   Add/remove as many awards below as you like.
-#   Only `title`, `awarder`, and `date` are required.
-#   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
-awards:
-  # - title: Neural Networks and Deep Learning
-  #   url: https://www.coursera.org/learn/neural-networks-deep-learning
-  #   date: '2023-11-25'
-  #   awarder: Coursera
-  #   icon: coursera
-  #   summary: |
-  #     I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
-  # - title: Blockchain Fundamentals
-  #   url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
-  #   date: '2023-07-01'
-  #   awarder: edX
-  #   icon: edx
-  #   summary: |
-  #     Learned:
-  #     - Synthesize your own blockchain solutions
-  #     - Gain an in-depth understanding of the specific mechanics of Bitcoin
-  #     - Understand Bitcoin’s real-life applications and learn how to attack and destroy Bitcoin, Ethereum, smart contracts and Dapps, and alternatives to Bitcoin’s Proof-of-Work consensus algorithm
-  # - title: 'Object-Oriented Programming in R'
-  #   url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
-  #   certificate_url: https://www.datacamp.com
-  #   date: '2023-01-21'
-  #   awarder: datacamp
-  #   icon: datacamp
-  #   summary: |
-  #     Object-oriented programming (OOP) lets you specify relationships between functions and the objects that they can act on, helping you manage complexity in your code. This is an intermediate level course, providing an introduction to OOP, using the S3 and R6 systems. S3 is a great day-to-day R programming tool that simplifies some of the functions that you write. R6 is especially useful for industry-specific analyses, working with web APIs, and building GUIs.
 ---
 
 ## About Me
