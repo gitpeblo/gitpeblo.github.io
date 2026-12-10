@@ -41,7 +41,7 @@ profiles:
   - icon: brands/github
     url: https://github.com/gitpeblo
   - icon: brands/linkedin
-    url: www.linkedin.com/in/paolo-bonfini-phd-085a6a179
+    url: https://www.linkedin.com/in/paolo-bonfini-phd-085a6a179/
   # - icon: academicons/google-scholar
   #   url: https://scholar.google.com/
   - icon: academicons/orcid
