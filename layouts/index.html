@@ -1,4 +1,5 @@
 {{- $portrait := resources.Get "generated/portraits/avatar-sideways-engraved.png" -}}
+{{- $animatedPortrait := resources.Get "generated/portraits/avatar-sideways-engraved-edge.gif" -}}
 {{- $stylesheet := resources.Get "css/deep-slate.css" | minify | fingerprint -}}
 {{- $icon := resources.Get "media/icon.png" -}}
 {{- $experience := site.GetPage "/experience" -}}
@@ -64,8 +65,11 @@
             {{ with $experience }}<a href="{{ .RelPermalink }}">Experience</a>{{ end }}
           </div>
         </div>
-        <img class="photo" src="{{ $portrait.RelPermalink }}" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}"
-          alt="Line-screen engraving of Paolo Bonfini looking sideways">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ $portrait.RelPermalink }}">
+          <img class="photo" src="{{ $animatedPortrait.RelPermalink }}" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}"
+            alt="Line-screen engraving of Paolo Bonfini looking sideways">
+        </picture>
       </div>
     </div>
   </section>
