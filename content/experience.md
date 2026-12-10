@@ -10,14 +10,23 @@ design:
 
 # Page sections
 sections:
-  - block: resume-experience
+  - block: experience-timeline
     content:
       username: admin
+      groups:
+        - title: Industry experience
+          track: industry
+          icon: briefcase
+        - title: Research experience
+          track: research
+          icon: beaker
+        - title: Teaching and academic leadership
+          track: teaching
+          icon: academic-cap
+        - title: Education
+          icon: book-open
     design:
-      # Hugo date format
       date_format: '2006'
-      # Education or Experience section first?
-      is_education_first: false
   - block: resume-skills
     content:
       title: Skills

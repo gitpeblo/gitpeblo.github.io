@@ -87,13 +87,21 @@ education:
 # The CV lists these roles by year. The Experience page displays years only.
 work:
   - position: Senior Data Scientist
+    track: industry
     company_name: UniversiData (Italy)
     date_start: '2025-01-01'
     summary: |
       - Teach machine learning, AI agents, and time-series analysis to business teams.
       - Developed an AI generator for teaching materials within a learning management system.
       - Developed a clustering-based customer recommendation system.
+  - position: Data Science and AI Instructor and Course Coordinator
+    track: teaching
+    company_name: UniversiData (Italy)
+    date_start: '2025-01-01'
+    date_end: '2026-01-01'
+    summary: Taught and coordinated data science and AI courses at BNL through UniversiData.
   - position: Leading Research Engineer
+    track: industry
     company_name: Quantum Innovation (Greece)
     date_start: '2023-01-01'
     date_end: '2025-01-01'
@@ -102,11 +110,13 @@ work:
       - Created an interactive learning platform for quantum machine learning.
       - Supervised projects on language models, computer vision, and 3D reconstruction with NeRF.
   - position: Lecturer in Machine Learning
+    track: teaching
     company_name: University of Crete (Greece)
     date_start: '2022-01-01'
     date_end: '2025-01-01'
     summary: Taught university-level machine learning courses.
   - position: Senior Data Scientist
+    track: industry
     company_name: Carrera / Ballista (USA)
     date_start: '2021-01-01'
     date_end: '2023-01-01'
@@ -114,28 +124,29 @@ work:
       - Applied machine learning to DevOps and reduced Kafka cluster setup time by a factor of 1000.
       - Led teams working on data analysis and machine-learning projects.
   - position: Postdoctoral Researcher in Bioinformatics
+    track: research
     company_name: University of Crete (Greece)
     date_start: '2020-01-01'
     date_end: '2021-01-01'
     summary: Designed a machine-learning algorithm to translate genomic data across different diseases and species.
-  - position: Teaching Assistant in Machine Learning
-    company_name: University of Crete (Greece)
-    date_end: '2020-01-01'
-    summary: Assisted in teaching university-level machine learning.
   - position: Co-founder and Instructor
+    track: teaching
     company_name: AstroStat Academy
     date_start: '2019-01-01'
     summary: Co-founded the AstroStat School in Crete and help teach and organize the Academy’s statistics and machine-learning schools.
   - position: Lecturer in Astrophysics
+    track: teaching
     company_name: National Autonomous University of Mexico (UNAM)
     date_end: '2017-01-01'
     summary: Taught astrophysics at UNAM in Mexico.
   - position: Postdoctoral Researcher in Astrophysics
+    track: research
     company_name: National Observatory of Athens, UNAM, and Swinburne University
     date_start: '2013-01-01'
     date_end: '2020-01-01'
     summary: Studied galaxy morphology and evolution using astronomical observations, physical models, numerical simulations, and dedicated research software.
   - position: Visiting Researcher
+    track: research
     company_name: Caltech, NASA Goddard Space Flight Center, and Harvard-Smithsonian Center for Astrophysics
     date_start: '2008-01-01'
     date_end: '2019-01-01'
